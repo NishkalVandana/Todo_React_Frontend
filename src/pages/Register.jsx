@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom"
 import { useState } from "react"
 import { useNavigate } from "react-router-dom"
-import Login from "./login"
 function Register(){
     const [username,setusername]=useState("")
     const [email,setusermail]=useState("")
