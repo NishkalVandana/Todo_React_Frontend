@@ -11,7 +11,7 @@ function Register(){
     
         try {
             const response = await fetch(
-                "https://flaskapi-1-2f79.onrender.com/api/register",
+                "https://todobackend-production-05d2.up.railway.app/api/register",
                 {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
@@ -23,6 +23,7 @@ function Register(){
     
             if (!response.ok) {
                 console.log("Registration failed:", data.error);
+                alert(data.error || "Registration failed");
                 return;
             }
     
@@ -53,7 +54,7 @@ function Register(){
                     <input type="password" name="password" id="password" className="w-full p-2 border rounded-md"
                     value={password} onChange={(e)=>setuserpassword(e.target.value)}/> 
                 </div>
-                <button type="submit" className="px-4 py-2 rounded-md text-black bg-blue-300">Register</button>
+                <button type="submit" className="px-4 py-2 rounded-md text-black bg-blue-300 hover:bg-blue-400">Register</button>
                 <p>Already have an account?&nbsp;
                 <Link className="text-blue-600" to="/login">Login</Link>
                 </p>
