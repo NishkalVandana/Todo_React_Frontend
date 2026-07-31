@@ -11,7 +11,7 @@ function Register(){
     
         try {
             const response = await fetch(
-                "https://todobackend-production-05d2.up.railway.app/api/register",
+                `${import.meta.env.VITE_API_URL}/api/register`,
                 {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
